@@ -1,0 +1,3 @@
+Pillow
+PyInstaller
+playsound==1.2.2
